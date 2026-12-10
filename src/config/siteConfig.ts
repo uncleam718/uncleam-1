@@ -37,15 +37,15 @@ const pages = resolvePageToggles({
 	// ── 关于 (About) ──────────────────────────────────
 
 	// 打赏页面开关
-	sponsor: true,
+	sponsor: false,
 });
 
 export const siteConfig: SiteConfig = {
 	// 站点标题
-	title: "Firefly",
+	title: "uncleam的个人博客",
 
 	// 站点副标题
-	subtitle: "Demo site",
+	subtitle: "uncleam",
 
 	// 站点 URL
 	//site_url: "https://firefly.cuteleaf.cn",
@@ -57,9 +57,7 @@ export const siteConfig: SiteConfig = {
 
 	// 站点关键词
 	keywords: [
-		"Firefly",
-		"Fuwari",
-		"Astro",
+		"uncleam",
 		"ACGN",
 		"博客",
 		"技术博客",
@@ -261,10 +259,10 @@ export const siteConfig: SiteConfig = {
 	},
 
 	// ── Bilibili配置 ──────────────────────────────────
-	bilibili: {
+	//bilibili: {
 		// 你的 Bilibili 用户 UID
-		uid: "38932988",
-	},
+		//uid: "38932988",
+	//},
 
 	// ── 番组计划bangumi配置 ──────────────────────────────────
 	bangumi: {
